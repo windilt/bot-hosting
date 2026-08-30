@@ -10,7 +10,7 @@
       "listen_port": 8080,
       "users": [
         {
-          "uuid": "你的uuid"
+          "uuid": "e58a5c40-fd30-4eeb-88e2-495462c2e7c1"
         }
       ],
       "transport": {
